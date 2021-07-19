@@ -19,7 +19,6 @@ ___
 
 * [Doge Microsystems DIY Dialup Server](https://dogemicrosystems.ca/wiki/Dial_up_server)
 
-This is a fantastic project that I run in my own home. Using a raspberry pi and some cheap VOIP Analog Telephone Adapters(ATA) you can connect one or more vintage computers to the internet using real modems! To scale up just buy more ATA's.
+This is a fantastic project that I run in my own home. Using a raspberry pi and some cheap VOIP Analog Telephone Adapters(ATA) you can connect one or more vintage computers to the internet using real modems! To scale up just buy more ATA's. Each computer can access TCP/IP dial up networking through the Pi's internet connection. They can also dial each other because each computer gets its own dedicated telephone number!
 
-* [DreamPi](https://segaretro.org/DreamPi) for Sega Dreamcast
-
+* [DreamPi](https://segaretro.org/DreamPi) is a similar project to Doge Microsystems' except it's for the SEGA Dreamcast and it does not use a VOIP phone network. Instead it uses a direct modem-to-modem configuration using a simple Line Voltage Inducer. 
