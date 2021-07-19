@@ -1,5 +1,7 @@
 Welcome to the retro-computing-internet-resources wiki!
 
+![](https://raw.githubusercontent.com/ssshake/retro-computing-internet-resources/main/screenshots/logo-small.png)
+
 1. [Dialup Hardware Solutions](https://github.com/ssshake/retro-computing-internet-resources/wiki/Hardware)
 2. [Browsers](https://github.com/ssshake/retro-computing-internet-resources/wiki/Browsers)
 3. [BBS Clients](https://github.com/ssshake/retro-computing-internet-resources/wiki/BBS-Clients)
