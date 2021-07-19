@@ -1,4 +1,4 @@
-Welcome to the retro-computing-internet-resources wiki!
+### Welcome to the retro-computing-internet-resources wiki!
 
 ![](https://raw.githubusercontent.com/ssshake/retro-computing-internet-resources/main/screenshots/logo-small.png)
 
