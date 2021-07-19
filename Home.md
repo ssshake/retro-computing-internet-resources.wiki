@@ -6,3 +6,4 @@ Welcome to the retro-computing-internet-resources wiki!
 4. [Other Clients](https://github.com/ssshake/retro-computing-internet-resources/wiki/Other-Clients)
 5. [Hosted Services](https://github.com/ssshake/retro-computing-internet-resources/wiki/Hosted-Services)
 6. [Self-Hosted Projects](https://github.com/ssshake/retro-computing-internet-resources/wiki/Self-Hosted-Projects)
+7. [HTTP Proxies](https://github.com/ssshake/retro-computing-internet-resources/wiki/HTTP-Proxies)
