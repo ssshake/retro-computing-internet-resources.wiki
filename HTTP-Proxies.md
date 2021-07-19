@@ -1,1 +1,1 @@
-Todo: talk about strictly web proxies here. 
+Todo: talk strictly about web proxies here. Be mindful not to make this a redundant section of hosted/self-hosted projects. 
