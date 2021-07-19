@@ -1,0 +1,1 @@
+Todo: talk about strictly web proxies here. 
