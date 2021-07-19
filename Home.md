@@ -12,7 +12,7 @@
 6. [Self-Hosted Projects](https://github.com/ssshake/retro-computing-internet-resources/wiki/Self-Hosted-Projects)
 7. [HTTP Proxies](https://github.com/ssshake/retro-computing-internet-resources/wiki/HTTP-Proxies)
 8. [Uncategorized Links](https://github.com/ssshake/retro-computing-internet-resources/wiki/Uncategorized)
-
+9. [Websites Compatible with Vintage Computers](https://github.com/ssshake/retro-computing-internet-resources/wiki/Websites-Compatible-With-Vintage-Computers)
 
 
 Here is the **[List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!**
