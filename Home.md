@@ -1,8 +1,8 @@
 Welcome to the retro-computing-internet-resources wiki!
 
 1. [Dialup Hardware Solutions](https://github.com/ssshake/retro-computing-internet-resources/wiki/Hardware)
-2. [Browsers]()
-3. [BBS Clients]()
-4. [Other Clients]()
-5. [Hosted Services]()
-6. [Self-Hosted Projects]()
+2. [Browsers](https://github.com/ssshake/retro-computing-internet-resources/wiki/Browsers)
+3. [BBS Clients](https://github.com/ssshake/retro-computing-internet-resources/wiki/BBS-Clients)
+4. [Other Clients](https://github.com/ssshake/retro-computing-internet-resources/wiki/Other-Clients)
+5. [Hosted Services](https://github.com/ssshake/retro-computing-internet-resources/wiki/Hosted-Services)
+6. [Self-Hosted Projects](https://github.com/ssshake/retro-computing-internet-resources/wiki/Self-Hosted-Projects)
