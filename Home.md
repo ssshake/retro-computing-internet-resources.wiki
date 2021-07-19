@@ -12,3 +12,5 @@
 6. [Self-Hosted Projects](https://github.com/ssshake/retro-computing-internet-resources/wiki/Self-Hosted-Projects)
 7. [HTTP Proxies](https://github.com/ssshake/retro-computing-internet-resources/wiki/HTTP-Proxies)
 8. [Uncategorized Links](https://github.com/ssshake/retro-computing-internet-resources/wiki/Uncategorized)
+
+Here is the [List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!
