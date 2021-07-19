@@ -21,6 +21,8 @@ ___
 
 This is a fantastic project that I run in my own home. Using a raspberry pi and some cheap VOIP Analog Telephone Adapters(ATA) you can connect one or more vintage computers to the internet using real modems! To scale up just buy more ATA's. Each computer can access TCP/IP dial up networking through the Pi's internet connection. They can also dial each other because each computer gets its own dedicated telephone number!
 
+You can also create this set up on any generic linux machine, a Pi is not required. What's nice about this is it gives you more modem options. You could install an internal modem into a desktop PC motherboard which has PCI slots. With the Pi, you will need an external modem. 
+
 * [DreamPi](https://segaretro.org/DreamPi) 
 
 This is a similar project to Doge Microsystems' except it's for the SEGA Dreamcast and it does not use a VOIP phone network. Instead it uses a direct modem-to-modem configuration using a simple Line Voltage Inducer ([found here](https://www.tindie.com/products/theoldnet/telephone-line-voltage-inducer-for-dreamcast-lvi/)). 
