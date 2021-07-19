@@ -15,4 +15,4 @@
 
 
 
-**Here is the [List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!**
+Here is the **[List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!**
