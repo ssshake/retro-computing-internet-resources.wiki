@@ -1,0 +1,1 @@
+This is a list of websites that happen to work on old computers, whether or not that is their primary function. 
