@@ -13,6 +13,7 @@
 7. [HTTP Proxies](https://github.com/ssshake/retro-computing-internet-resources/wiki/HTTP-Proxies)
 8. [Uncategorized Links](https://github.com/ssshake/retro-computing-internet-resources/wiki/Uncategorized)
 9. [Websites Compatible with Vintage Computers](https://github.com/ssshake/retro-computing-internet-resources/wiki/Websites-Compatible-With-Vintage-Computers)
+10. [Pre-Rendered Proxies](https://github.com/ssshake/retro-computing-internet-resources/wiki/Pre-Rendered-Proxies)
 
 
 Here is the **[List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!**
