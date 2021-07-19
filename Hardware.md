@@ -12,14 +12,14 @@ Todo: list all of the other competing projects here.
 #### Raspberry Pi Based Dialup over Serial
 
 * [http://www.steptail.com/guides:virtual_modem](http://www.steptail.com/guides:virtual_modem)
-* [DreamPi](https://segaretro.org/DreamPi) for Sega Dreamcast
 
 ___
 
 ### Getting Online with Real Modems
 
-[Doge Microsystems DIY Dialup Server](https://dogemicrosystems.ca/wiki/Dial_up_server)
+* [Doge Microsystems DIY Dialup Server](https://dogemicrosystems.ca/wiki/Dial_up_server)
 
 This is a fantastic project that I run in my own home. Using a raspberry pi and some cheap VOIP Analog Telephone Adapters(ATA) you can connect one or more vintage computers to the internet using real modems! To scale up just buy more ATA's.
 
+* [DreamPi](https://segaretro.org/DreamPi) for Sega Dreamcast
 
