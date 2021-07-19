@@ -7,7 +7,7 @@ Shameless plug, I make and sell my own version of the popular RS232 to TTL WIFI 
 * [http://theoldnet.com/store](http://theoldnet.com/store)
 * [https://github.com/ssshake/vintage-computer-wifi-modem](https://github.com/ssshake/vintage-computer-wifi-modem)
 
-Todo: list all of the other competing projects here.
+Todo: list all of the other competing projects here for some hopefully unbiased comparison. 
 
 #### Raspberry Pi Based Dialup over Serial
 
