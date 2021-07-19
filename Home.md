@@ -18,5 +18,5 @@
 Here is the **[List of Projects](https://github.com/ssshake/retro-computing-internet-resources/blob/main/README.md)!**
 
 
-Contribute to this wiki can be done offline by cloning the WIKI's repo: https://github.com/ssshake/retro-computing-internet-resources.wiki.git
+**Contribute** to this Wiki can be done offline by cloning the WIKI's repo: https://github.com/ssshake/retro-computing-internet-resources.wiki.git
 Please note this is a different repository than the main repo containing the README.md
