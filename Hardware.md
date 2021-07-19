@@ -12,7 +12,7 @@ Todo: list all of the other competing projects here.
 #### Raspberry Pi Based Dialup over Serial
 
 * [http://www.steptail.com/guides:virtual_modem](http://www.steptail.com/guides:virtual_modem)
-* [DreamPi](https://segaretro.org/DreamPi)
+* [DreamPi](https://segaretro.org/DreamPi) for Sega Dreamcast
 
 ___
 
