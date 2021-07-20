@@ -8,3 +8,4 @@ These are sites which were suggested to me that I don't know what to do with yet
 * [https://www.amibay.com/content.php](https://www.amibay.com/content.php)
 * [http://dosdays.co.uk/](http://dosdays.co.uk/)
 * [https://www.vogons.org/](https://www.vogons.org/)
+* [https://macintoshgarden.org/](https://macintoshgarden.org/)
