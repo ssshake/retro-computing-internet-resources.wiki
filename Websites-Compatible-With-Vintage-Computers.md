@@ -3,6 +3,6 @@ This is a list of websites that happen to work on old computers, whether or not 
 These requirements are:
 
 1. No-SSL
-2. Any Javascript on the site works with Netscape 1.0
-3. No embedded content to 3rd party services which may be incompatible (google analytics for example)
-4. The site needs to cooperate with the host and charset header expectations of older browsers
+2. Any JavaScript on the site works with original JavaScript capable browsers. 
+3. No embedded content to 3rd party services which may be incompatible (google analytics for example).
+4. The site needs to cooperate with the host and charset header expectations of older browsers.
