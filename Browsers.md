@@ -12,3 +12,4 @@ A list of retro browsers
 ### Windows
 
 * [RetroZilla](https://rn10950.github.io/RetroZillaWeb/)
+* [MyPal](https://www.mypal-browser.org/)
