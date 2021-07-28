@@ -12,6 +12,7 @@ Todo: list all of the other competing projects here for some hopefully unbiased 
 #### Raspberry Pi Based Dialup over Serial
 
 * [http://www.steptail.com/guides:virtual_modem](http://www.steptail.com/guides:virtual_modem)
+* [https://hackaday.com/2020/06/01/easy-internet-for-retro-computers-with-the-pimodem/](https://hackaday.com/2020/06/01/easy-internet-for-retro-computers-with-the-pimodem/)
 
 ___
 
