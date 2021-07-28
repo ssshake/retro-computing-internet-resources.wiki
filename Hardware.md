@@ -13,6 +13,7 @@ Todo: list all of the other competing projects here for some hopefully unbiased 
 
 * [http://www.steptail.com/guides:virtual_modem](http://www.steptail.com/guides:virtual_modem)
 * [https://hackaday.com/2020/06/01/easy-internet-for-retro-computers-with-the-pimodem/](https://hackaday.com/2020/06/01/easy-internet-for-retro-computers-with-the-pimodem/)
+* http://podsix.org/articles/pimodem/
 
 ___
 
