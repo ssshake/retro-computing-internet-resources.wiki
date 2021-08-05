@@ -28,3 +28,5 @@ You can also create this set up on any generic linux machine, a Pi is not requir
 * [DreamPi](https://segaretro.org/DreamPi) 
 
 This is a similar project to Doge Microsystems' except it's for the SEGA Dreamcast and it does not use a VOIP phone network. Instead it uses a direct modem-to-modem configuration using a simple Line Voltage Inducer ([found here](https://www.tindie.com/products/theoldnet/telephone-line-voltage-inducer-for-dreamcast-lvi/)). 
+
+* [Dialup in the Age of Broadband](https://gekk.info/articles/ata-dialup.html)
